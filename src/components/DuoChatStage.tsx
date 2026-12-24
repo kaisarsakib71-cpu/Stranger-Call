@@ -137,7 +137,7 @@ export function DuoChatStage({
       </div>
 
       {/* DESKTOP RIGHT FLOATING CARD: Duo Chat */}
-      <div className="hidden md:block w-[226px] absolute right-5 top-1/2 -translate-y-1/2 z-20 rounded-3xl bg-white/80 backdrop-blur-2xl border border-white/85 shadow-[0_20px_50px_rgba(15,23,42,0.3)] p-5">
+      <div className="hidden md:block w-[228px] absolute right-5 top-1/2 -translate-y-1/2 z-20 rounded-3xl bg-white/92 backdrop-blur-2xl border border-white shadow-[0_20px_50px_rgba(15,23,42,0.38)] p-5">
         <DuoCardContent
           stranger={stranger}
           elapsedSeconds={elapsedSeconds}

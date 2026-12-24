@@ -126,7 +126,7 @@ export function LoungeStage({
       </div>
 
       {/* DESKTOP RIGHT FLOATING CARD: Voice Chat / Join Random */}
-      <div className="hidden md:flex flex-col items-center text-center w-[210px] absolute right-5 top-1/2 -translate-y-1/2 z-20 rounded-3xl bg-white/75 backdrop-blur-2xl border border-white/80 shadow-[0_20px_50px_rgba(15,23,42,0.28)] p-5">
+      <div className="hidden md:flex flex-col items-center text-center w-[216px] absolute right-5 top-1/2 -translate-y-1/2 z-20 rounded-3xl bg-white/92 backdrop-blur-2xl border border-white shadow-[0_20px_50px_rgba(15,23,42,0.35)] p-5">
         <div className="flex items-center gap-2 text-slate-900 font-bold text-[15px]">
           <AudioLines className="w-5 h-5 text-indigo-600" />
           <span>Voice Chat</span>
