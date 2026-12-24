@@ -43,16 +43,23 @@ export function LoungeStage({
           key={seat.id}
           type="button"
           onClick={() => onSelectSeat(seat.id)}
-          className={`group flex flex-col items-center justify-center transition-all ${
-            isMobileGrid ? "p-2 rounded-2xl bg-white/10 border border-dashed border-white/30 hover:bg-white/20" : ""
+          className={`group flex flex-col items-center justify-center transition-all cursor-pointer ${
+            isMobileGrid
+              ? "p-3 rounded-2xl bg-white/10 backdrop-blur-md border border-dashed border-white/35 hover:bg-white/20"
+              : ""
           }`}
-          title="Click to take this seat"
+          title="Click to join this voice seat"
+          aria-label={`Join seat ${seat.id}`}
         >
-          <div className="w-11 h-11 sm:w-13 sm:h-13 rounded-full border-2 border-dashed border-amber-200/80 bg-slate-900/45 backdrop-blur-md flex items-center justify-center text-amber-200 group-hover:scale-105 group-hover:bg-amber-400/25 transition-all shadow-lg">
-            <Plus className="w-5 h-5" />
+          <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full border-2 border-dashed border-white/80 bg-slate-900/45 backdrop-blur-md flex items-center justify-center text-white group-hover:scale-110 group-hover:border-amber-300 group-hover:bg-amber-400/30 transition-all shadow-[0_6px_20px_rgba(0,0,0,0.45)]">
+            <Plus className="w-5 h-5 stroke-[2.5]" />
           </div>
-          <span className="mt-1 px-2 py-0.5 rounded-full bg-slate-900/70 text-[10px] font-medium text-amber-100">
-            Join Seat
+          <span
+            className={`mt-1 px-2 py-0.5 rounded-full bg-slate-900/75 text-[10px] font-semibold text-amber-100 transition-opacity ${
+              isMobileGrid ? "opacity-100" : "opacity-0 group-hover:opacity-100"
+            }`}
+          >
+            Join
           </span>
         </button>
       );

@@ -32,7 +32,7 @@ export default function HomePage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   // Lounge state
-  const [mySeatId, setMySeatId] = useState<string | null>("right-1");
+  const [mySeatId, setMySeatId] = useState<string | null>(null);
   const [myMicOn, setMyMicOn] = useState(true);
   const [speakerOn, setSpeakerOn] = useState(true);
 
