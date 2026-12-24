@@ -86,6 +86,11 @@ export default function HomePage() {
     }
     setActiveSection(section);
     setViewMode("lounge");
+    if (section === "hangout") {
+      setMyMicOn(false);
+    } else if (section === "home") {
+      setMyMicOn(true);
+    }
   };
 
   const handleSelectSeat = (seatId: string) => {
@@ -199,8 +204,13 @@ export default function HomePage() {
                   <AudioLines className="w-4.5 h-4.5" />
                 </div>
                 <div className="leading-tight">
-                  <div className="text-[13.5px] font-bold text-slate-900">
-                    Welcome to {currentRoom.name}!
+                  <div className="text-[13.5px] font-bold text-slate-900 flex items-center gap-1.5">
+                    <span>{currentRoom.id === "home" ? "🎙️" : "🎧"}</span>
+                    <span>
+                      {currentRoom.id === "home"
+                        ? `Welcome to ${currentRoom.name}!`
+                        : `${currentRoom.name} • Listener Mode`}
+                    </span>
                   </div>
                   <div className="text-[11.5px] font-medium text-slate-600">
                     {currentRoom.subtitle}

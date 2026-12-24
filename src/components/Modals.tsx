@@ -342,7 +342,10 @@ export function VoiceRoomsDirectoryModal({
                 </span>
               </div>
               <div className="mt-2 font-bold text-slate-900 flex items-center justify-between">
-                <span>{room.name}</span>
+                <span className="flex items-center gap-1.5">
+                  <span>{room.id === "home" ? "🎙️" : "🎧"}</span>
+                  <span>{room.name}</span>
+                </span>
                 <ArrowRight className="w-4 h-4 text-slate-400 group-hover:translate-x-0.5 transition-transform" />
               </div>
               <p className="text-xs text-slate-500 mt-1 line-clamp-2">{room.subtitle}</p>

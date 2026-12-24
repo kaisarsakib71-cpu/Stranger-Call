@@ -24,7 +24,7 @@ interface SidebarProps {
 const NAV_ITEMS: { id: NavSection; label: string; icon: React.ElementType }[] = [
   { id: "home", label: "Home", icon: Home },
   { id: "voice-rooms", label: "Voice Rooms", icon: Volume2 },
-  { id: "hangout", label: "Hangout", icon: Headphones },
+  { id: "hangout", label: "Just Listen", icon: Headphones },
 ];
 
 export function StrangerLogo({ className = "w-9 h-9" }: { className?: string }) {

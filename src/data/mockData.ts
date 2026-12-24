@@ -28,17 +28,17 @@ export const ROOM_PRESETS: Record<string, RoomPreset> = {
   home: {
     id: "home",
     name: "Stranger Lounge",
-    subtitle: "Find your stranger and enjoy a voice chat...",
+    subtitle: "Everyone can turn on their mic and talk live with strangers!",
     onlineCount: 2381,
-    ambientTag: "Main Lobby",
+    ambientTag: "Mic On • Talk",
     seats: DEFAULT_LOUNGE_SEATS,
   },
   hangout: {
     id: "hangout",
-    name: "Hangout",
-    subtitle: "Open mic hangout — talk about anything!",
+    name: "Just Listen",
+    subtitle: "For those who only want to listen — join quietly with mic off.",
     onlineCount: 327,
-    ambientTag: "Open Mic",
+    ambientTag: "Listener Mode",
     seats: DEFAULT_LOUNGE_SEATS,
   },
 };
