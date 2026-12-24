@@ -124,13 +124,7 @@ export default function HomePage() {
     if (viewMode === "duo") {
       startRandomMatch();
     } else {
-      const roomKeys: NavSection[] = [
-        "home",
-        "chill-zone",
-        "anime-vibes",
-        "gaming-room",
-        "hangout",
-      ];
+      const roomKeys: NavSection[] = ["home", "hangout"];
       const nextIdx = (roomKeys.indexOf(activeSection) + 1) % roomKeys.length;
       setActiveSection(roomKeys[nextIdx]);
     }

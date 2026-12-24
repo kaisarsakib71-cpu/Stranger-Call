@@ -4,9 +4,6 @@ import React from "react";
 import {
   Home,
   Volume2,
-  Smile,
-  Sparkles,
-  Gamepad2,
   Headphones,
   Settings,
   HelpCircle,
@@ -27,9 +24,6 @@ interface SidebarProps {
 const NAV_ITEMS: { id: NavSection; label: string; icon: React.ElementType }[] = [
   { id: "home", label: "Home", icon: Home },
   { id: "voice-rooms", label: "Voice Rooms", icon: Volume2 },
-  { id: "chill-zone", label: "Chill Zone", icon: Smile },
-  { id: "anime-vibes", label: "Anime Vibes", icon: Sparkles },
-  { id: "gaming-room", label: "Gaming Room", icon: Gamepad2 },
   { id: "hangout", label: "Hangout", icon: Headphones },
 ];
 

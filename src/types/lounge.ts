@@ -1,10 +1,4 @@
-export type NavSection =
-  | "home"
-  | "voice-rooms"
-  | "chill-zone"
-  | "anime-vibes"
-  | "gaming-room"
-  | "hangout";
+export type NavSection = "home" | "voice-rooms" | "hangout";
 
 export type ViewMode = "lounge" | "duo";
 
